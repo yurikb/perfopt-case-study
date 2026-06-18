@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.idea/
+*.class
+target/
+logs/
+*.log
+.DS_Store
